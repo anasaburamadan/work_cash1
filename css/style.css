@@ -1,0 +1,26 @@
+/* ========== Global ========== */
+body {
+  background: #f6f7fb;
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial;
+}
+
+.hero-section {
+  background: linear-gradient(180deg, #ffffff, #f6f7fb);
+}
+
+.rounded-4 { border-radius: 1.25rem !important; }
+
+/* Status badges */
+.badge-available { background: #e7f7ee; color: #137a3a; }
+.badge-full { background: #fdecec; color: #a01616; }
+
+/* Hover row feel */
+.table tbody tr:hover {
+  background: #fafbff;
+}
+
+/* Responsive tweaks */
+@media (max-width: 576px) {
+  .navbar-brand { font-size: 1rem; }
+  h1.display-6 { font-size: 1.8rem; }
+}
